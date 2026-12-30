@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 1326" width="760" height="1326" font-family="Helvetica, Arial, sans-serif"><rect width="760" height="1326" fill="#0B141A"/><rect x="0" y="0" width="760" height="92" fill="#202C33"/>
+<circle cx="56" cy="46" r="26" fill="#00A884"/>
+<text x="56" y="55" font-size="26" fill="#FFFFFF" font-weight="700" text-anchor="middle">A</text>
+<text x="98" y="42" font-size="24" fill="#E9EDEF" font-weight="600" text-anchor="start">Assistente</text>
+<text x="98" y="68" font-size="16" fill="#8696A0" font-weight="400" text-anchor="start">canal de mensagens da rede de agentes</text>
+<rect x="28" y="114" width="704" height="64" rx="14" fill="#202C33"/>
+<text x="48" y="155" font-size="23" fill="#E9EDEF" font-weight="400" text-anchor="start">Bom dia, Rafael. Hoje só uma coisa não pode esperar.</text>
+<rect x="28" y="192" width="704" height="64" rx="14" fill="#202C33"/>
+<circle cx="58" cy="225" r="10" fill="#E5484D"/>
+<text x="78" y="233" font-size="23" fill="#E9EDEF" font-weight="700" text-anchor="start">AGIR AGORA</text>
+<rect x="28" y="270" width="704" height="320" rx="14" fill="#202C33"/>
+<text x="48" y="311" font-size="23" fill="#E9EDEF" font-weight="400" text-anchor="start">1. CDB do Banco Aurora, R$ 8.000,00, vence em 14/03.</text>
+<text x="48" y="343" font-size="23" fill="#E9EDEF" font-weight="400" text-anchor="start">As opções de reaplicação estão na notificação do</text>
+<text x="48" y="375" font-size="23" fill="#E9EDEF" font-weight="400" text-anchor="start">Agente de Finanças. Sem decisão, o valor cai na</text>
+<text x="48" y="407" font-size="23" fill="#E9EDEF" font-weight="400" text-anchor="start">conta e para de render.</text>
+<line x1="28" y1="422" x2="732" y2="422" stroke="#2A3942" stroke-width="1.5"/>
+<text x="380.0" y="455" font-size="23" fill="#00A884" font-weight="500" text-anchor="middle">Já reapliquei</text>
+<line x1="28" y1="472" x2="732" y2="472" stroke="#2A3942" stroke-width="1.5"/>
+<text x="380.0" y="505" font-size="23" fill="#00A884" font-weight="500" text-anchor="middle">Vou fazer hoje</text>
+<line x1="28" y1="522" x2="732" y2="522" stroke="#2A3942" stroke-width="1.5"/>
+<text x="380.0" y="555" font-size="23" fill="#00A884" font-weight="500" text-anchor="middle">Deixar cair na conta</text>
+<rect x="28" y="604" width="704" height="230" rx="14" fill="#202C33"/>
+<circle cx="58" cy="637" r="10" fill="#F2C037"/>
+<text x="78" y="645" font-size="23" fill="#E9EDEF" font-weight="700" text-anchor="start">ESTA SEMANA</text>
+<text x="48" y="683" font-size="23" fill="#E9EDEF" font-weight="400" text-anchor="start">• 15/03: filtro do purificador. Compra pronta,</text>
+<text x="48" y="715" font-size="23" fill="#E9EDEF" font-weight="400" text-anchor="start">tarefa 12.</text>
+<text x="48" y="747" font-size="23" fill="#E9EDEF" font-weight="400" text-anchor="start">• 16/03: consulta da Dona Lúcia às 14h. Ela pediu</text>
+<text x="48" y="779" font-size="23" fill="#E9EDEF" font-weight="400" text-anchor="start">carona.</text>
+<text x="48" y="811" font-size="23" fill="#E9EDEF" font-weight="400" text-anchor="start">• 18/03: fatura do cartão, R$ 3.870,40.</text>
+<rect x="28" y="848" width="704" height="64" rx="14" fill="#202C33"/>
+<circle cx="58" cy="881" r="10" fill="#3B82F6"/>
+<text x="78" y="889" font-size="23" fill="#E9EDEF" font-weight="700" text-anchor="start">RESPONDER</text>
+<rect x="28" y="926" width="704" height="256" rx="14" fill="#202C33"/>
+<text x="48" y="967" font-size="23" fill="#E9EDEF" font-weight="400" text-anchor="start">1. Faltam R$ 800,00 para o mínimo de março. Posso</text>
+<text x="48" y="999" font-size="23" fill="#E9EDEF" font-weight="400" text-anchor="start">lembrar você em 19/03, depois da fatura?</text>
+<line x1="28" y1="1014" x2="732" y2="1014" stroke="#2A3942" stroke-width="1.5"/>
+<text x="380.0" y="1047" font-size="23" fill="#00A884" font-weight="500" text-anchor="middle">Sim, em 19/03</text>
+<line x1="28" y1="1064" x2="732" y2="1064" stroke="#2A3942" stroke-width="1.5"/>
+<text x="380.0" y="1097" font-size="23" fill="#00A884" font-weight="500" text-anchor="middle">Outro dia</text>
+<line x1="28" y1="1114" x2="732" y2="1114" stroke="#2A3942" stroke-width="1.5"/>
+<text x="380.0" y="1147" font-size="23" fill="#00A884" font-weight="500" text-anchor="middle">Já aportei</text>
+<rect x="28" y="1196" width="704" height="96" rx="14" fill="#202C33"/>
+<circle cx="58" cy="1229" r="10" fill="#22C55E"/>
+<text x="78" y="1237" font-size="23" fill="#E9EDEF" font-weight="400" text-anchor="start">Passeio da Clara: recado entregue ao Agente de</text>
+<text x="78" y="1269" font-size="23" fill="#E9EDEF" font-weight="400" text-anchor="start">Filhos. Condomínio de março pago.</text><text x="380.0" y="1320" font-size="13" fill="#8696A0" text-anchor="middle">Dados inventados (família Monteiro)</text></svg>

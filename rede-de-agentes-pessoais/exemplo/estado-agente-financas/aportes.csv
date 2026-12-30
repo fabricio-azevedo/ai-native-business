@@ -1,0 +1,6 @@
+mes,data,destino,valor,fonte
+março,03/03,Previdência Horizonte,"600,00",extrato Banco Aurora 03/03
+março,05/03,Tesouro pós-fixado,"1.000,00",extrato Corretora Litoral 05/03
+março,total até 11/03,,"1.600,00",
+março,mínimo mensal,,"2.400,00",manual seção 5
+março,falta,,"800,00",

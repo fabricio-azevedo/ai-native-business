@@ -1,0 +1,4 @@
+id,tarefa,status,agente_responsavel,proximo_agente,pedido,dados_de_entrada,faltando,resultado
+11,Comparar aspiradores robô,Concluída,Assistente de pesquisa,Rafael,"Comparar 3 modelos até R$ 2.000 para casa com cachorro","3 vídeos de análise indicados pelo Rafael",,"Resumo na página Pesquisas. Decisão pendente: qual comprar"
+12,[Casa] Filtro do purificador,Nova,Assistente de mensagens,Assistente de mensagens,"Comprar 1 refil do purificador até 15/03","Loja Casa Clara, R$ 89,90, frete grátis, entrega em 2 dias. Pesquisa de 11/03",,
+13,[Casa] Conserto da persiana,Aguardando dados,Assistente de mensagens,Rafael,"Agendar visita técnica para a persiana da sala",,"Qual dia da semana que vem serve",

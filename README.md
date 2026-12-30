@@ -6,10 +6,16 @@ Este repositório reúne experimentos e soluções construídas com inteligênci
 
 ## O que você encontra aqui
 
-- **Projetos** — aplicações e protótipos de IA voltados à gestão
-- **Automações** — fluxos que reduzem trabalho manual e retrabalho
-- **Prompts e agentes** — instruções e agentes reutilizáveis para tarefas de gestão
-- **Aprendizados** — notas sobre o que funcionou, o que não funcionou e por quê
+- **Projetos**: aplicações e protótipos de IA voltados à gestão
+- **Automações**: fluxos que reduzem trabalho manual e retrabalho
+- **Prompts e agentes**: instruções e agentes reutilizáveis para tarefas de gestão
+- **Aprendizados**: notas sobre o que funcionou, o que não funcionou e por quê
+
+## Projetos publicados
+
+| Projeto | O que é |
+| --- | --- |
+| [Rede de agentes pessoais](rede-de-agentes-pessoais/) | Agentes de IA, um por assunto da vida pessoal, coordenados por uma página no Notion. Modelo reproduzível, com manuais, prompts, sistema de avaliação e dados inventados. |
 
 ## Em construção
 
